@@ -1,4 +1,6 @@
 # Goals and Aims 
 
-# Procedure 
+# Method
+
+# Results and Notes 
 
